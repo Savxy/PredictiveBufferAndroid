@@ -1,0 +1,12 @@
+{
+  "geode": "6.0.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091"
+  },
+  "version": "v1.6.0",
+  "id": "ai.predictivebuffer",
+  "name": "Predictive Input Buffer",
+  "developer": "savxy",
+  "description": "Android PRO 40/20 buffer with Thinking Space Wave late-window compensation, spam stabilization, and learned input cadence prediction."
+}
